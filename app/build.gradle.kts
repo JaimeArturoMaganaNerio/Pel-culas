@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
 }
 
 android {
@@ -40,9 +41,9 @@ android {
 }
 
 dependencies {
-    implementation("androidx.navigation3:navigation3-runtime:1.1.0-alphaXX") // Revisa la versión actual
-    implementation("androidx.navigation3:navigation3-ui:1.1.0-alphaXX")
     implementation(libs.androidx.navigation3.runtime)
+    implementation(libs.androidx.navigation3.ui)
+    implementation(libs.androidx.navigation3.viewmodel)
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.6.3")
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
